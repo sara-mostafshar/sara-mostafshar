@@ -8,6 +8,7 @@ I build **AI agents and simple, free web tools for project controllers and proje
 
 | Tool | What it answers | Try it |
 |---|---|---|
+| **Long-Lead Equipment Risk Radar** | Which long-lead equipment orders will arrive late, what could the delay cost, and what must be ordered next? PO list (SAP or another ERP) + schedule need dates, for data-centre and other large projects | [Open](https://sara-mostafshar.github.io/long-lead-equipment-risk-radar/) |
 | **Change & Contingency Tracker** | How much contingency is left, is it running out faster than the work, and which changes need a decision now? Change log (ERP export or Excel) to one page | [Open](https://sara-mostafshar.github.io/change-contingency-tracker/) · [Video](https://youtu.be/C9WpigIZswU) |
 | **Monte Carlo Risk Analysis** | How much contingency do we need? P50 / P80 cost and finish dates, risk drivers, management summary | [Open](https://sara-mostafshar.github.io/monte-carlo-risk-analysis/) · [Video](https://youtu.be/S6XUDV6LFCs) |
 | **Schedule Health Check** | Is the schedule good enough to report? DCMA 14-point assessment with a plain-English summary | [Open](https://sara-mostafshar.github.io/schedule-health-check/) · [Video](https://youtu.be/55a_eWYZm0c) |
